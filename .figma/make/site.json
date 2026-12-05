@@ -1,0 +1,10 @@
+{
+  "description": "A personal portfolio website that showcases professional work, skills, and experience to help creatives and professionals attract clients and career opportunities.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
